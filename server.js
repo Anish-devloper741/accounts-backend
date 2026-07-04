@@ -12,6 +12,9 @@ app.use(express.json());
 
 app.use("/api/users",   userRoute);
 app.use("/api/clients", clientRoute);
+app.get("/",(req,res)=>{
+  res.json({SuccessMessage:"Server is running"})
+})
 
 const PORT = process.env.PORT || 4000;
 
