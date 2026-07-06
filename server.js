@@ -18,6 +18,9 @@ app.get("/",(req,res)=>{
 
 const PORT = process.env.PORT || 4000;
 
+app.get("/",(req,res)=>{
+  res.json({SuccessMessage:"Server is running"})
+})
 mongoose.connect(process.env.MONGO_URI)
   .then(() => {
     console.log("✓ Mongo Connected");
