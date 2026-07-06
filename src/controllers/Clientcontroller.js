@@ -70,4 +70,4 @@ const deleteClient = async (req, res) => {
   }
 };
 
-module.exports = { addClient, getClients, updateClient, deleteClient };
+module.exports = { addClient, getClients, updateClient, deleteClient }; 
